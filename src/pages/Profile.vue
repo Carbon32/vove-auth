@@ -23,6 +23,7 @@ interface Profile {
     email: string
     created_at: string
     verified: boolean
+    role: "user" | "admin" | "test"
 }
 
 const auth = useAuthStore()
@@ -368,6 +369,10 @@ onMounted(() => {
                                 }}
                             </span>
 
+                            <span class="account-role">
+                                Role: {{ profile.role }}
+                            </span>
+
                             <span class="member-since">
                                 <CalendarDays :size="13" />
 
@@ -683,6 +688,7 @@ onMounted(() => {
 }
 
 .status,
+.account-role,
 .member-since,
 .session-status {
     display: flex;
@@ -690,6 +696,10 @@ onMounted(() => {
     gap: 6px;
     color: #626262;
     font-size: 10px;
+}
+
+.account-role {
+    text-transform: capitalize;
 }
 
 .status.verified {
