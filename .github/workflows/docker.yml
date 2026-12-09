@@ -24,4 +24,4 @@ jobs:
           push: true
           tags: |
             ${{ secrets.DOCKERHUB_USERNAME }}/vove-auth:latest
-            ${{ secrets.DOCKERHUB_USERNAME }}/vove-auth:${{ github.sha }
+            ${{ secrets.DOCKERHUB_USERNAME }}/vove-auth:${{ github.sha }}
