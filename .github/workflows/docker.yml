@@ -22,8 +22,6 @@ jobs:
         with:
           context: .
           push: true
-          build-args: |
-            VITE_API_URL=${{ vars.VITE_API_URL }}
           tags: |
             ${{ secrets.DOCKERHUB_USERNAME }}/vove-auth:latest
-            ${{ secrets.DOCKERHUB_USERNAME }}/vove-auth:${{ github.sha }}
+            ${{ secrets.DOCKERHUB_USERNAME }}/vove-auth:${{ github.sha }

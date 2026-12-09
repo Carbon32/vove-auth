@@ -2,9 +2,11 @@
     "navigation": {
         "home": "Inicio",
         "about": "Acerca de",
+        "contact": "Contacto",
         "login": "Iniciar sesión",
         "register": "Crear cuenta",
         "authentication": "Autenticación",
+        "profile": "Perfil",
         "language": "Idioma"
     },
     "home": {
@@ -18,5 +20,15 @@
         "answer_1": "Por alguna razón, me gusta mucho el manejo de errores.",
         "answer_2": "Uf, los componentes de archivo único son divertidos.",
         "answer_3": "Una plataforma antigua que creé, en la que integré el sistema de autenticación e hice algunas correcciones. Y aquí estamos."
+    },
+    "contact": {
+        "eyebrow": "CONTACTO",
+        "title": "Ponte en contacto",
+        "description": "¿Tienes alguna pregunta o sugerencia? Nos encantará escucharte.",
+        "email_title": "Escríbenos",
+        "email_copy": "Para preguntas, sugerencias o cualquier otro asunto, escríbenos a:",
+        "account_title": "¿Necesitas ayuda con tu cuenta?",
+        "account_copy": "Para problemas de inicio de sesión o contraseña, visita tu cuenta.",
+        "account_link": "Ir a la cuenta"
     }
 }
