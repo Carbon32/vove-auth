@@ -136,4 +136,18 @@ Ensure that any required desktop build dependencies are installed before running
 
 ---
 
+## Running with Docker
+
+If you prefer Docker, the project includes a dedicated script for running the application in a containerized environment.
+
+Execute:
+
+```bash
+bash docker.sh
+```
+
+Before doing so, make sure Docker is installed and running and that the required environment configuration is in place or you can modify the integrated workflow and publish your container on Docker Hub Container Image Library.
+
+---
+
 *Vove Auth provides a ready-to-configure frontend for Gopher Auth, combining authentication, account management, localization, and multi-platform support in a single Vue.js and TypeScript application.*
