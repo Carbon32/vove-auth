@@ -148,6 +148,8 @@ bash docker.sh
 
 Before doing so, make sure Docker is installed and running and that the required environment configuration is in place or you can modify the integrated workflow and publish your container on Docker Hub Container Image Library.
 
+For Docker-specific configuration options, refer to `docker.env.example`.
+
 ---
 
 *Vove Auth provides a ready-to-configure frontend for Gopher Auth, combining authentication, account management, localization, and multi-platform support in a single Vue.js and TypeScript application.*
